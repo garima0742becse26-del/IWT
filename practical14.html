@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Restaurant Menu</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #fff8f0;
+        }
+
+        header {
+            background-color: #8b0000;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 32px;
+        }
+
+        header p {
+            font-size: 16px;
+        }
+
+        .menu-title {
+            text-align: center;
+            margin: 30px;
+            color: #333;
+        }
+
+        .menu {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: stretch;
+            flex-wrap: wrap;
+            gap: 25px;
+            padding: 20px;
+        }
+
+        .card {
+            background-color: white;
+            width: 280px;
+            padding: 15px;
+            border-radius: 12px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+            text-align: center;
+            flex-grow: 0;
+            flex-shrink: 1;
+        }
+
+        .card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .card h3 {
+            color: #333;
+            font-size: 21px;
+        }
+
+        .card p {
+            color: #666;
+            font-size: 14px;
+            line-height: 1.5;
+        }
+
+        .price {
+            color: #8b0000;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        .tag {
+            color: green;
+            font-size: 13px;
+        }
+
+        button {
+            background-color: #8b0000;
+            color: white;
+            border: none;
+            padding: 12px;
+            width: 100%;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 15px;
+        }
+
+        button:hover {
+            background-color: #600000;
+        }
+
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+
+        @media (max-width: 600px) {
+            .menu {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .card {
+                width: 90%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Foodie's Restaurant</h1>
+        <p>Fresh Food | Great Taste | Best Prices</p>
+    </header>
+
+    <h2 class="menu-title">Our Special Menu</h2>
+
+    <div class="menu">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600"
+                 alt="Cheese Pizza">
+
+            <h3>Cheese Pizza</h3>
+
+            <p>Fresh cheese pizza with vegetables and special sauce.</p>
+
+            <p class="tag">⭐ 4.5 | Bestseller</p>
+
+            <div class="price">₹249</div>
+
+            <br><br>
+
+            <button>Order Now</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600"
+                 alt="Veg Burger">
+
+            <h3>Veg Burger</h3>
+
+            <p>Crispy vegetable patty with cheese and fresh salad.</p>
+
+            <p class="tag">⭐ 4.3 | Customer Favourite</p>
+
+            <div class="price">₹149</div>
+
+            <br><br>
+
+            <button>Order Now</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=600"
+                 alt="Hakka Noodles">
+
+            <h3>Hakka Noodles</h3>
+
+            <p>Delicious noodles cooked with fresh vegetables.</p>
+
+            <p class="tag">⭐ 4.6 | Popular Choice</p>
+
+            <div class="price">₹199</div>
+
+            <br><br>
+
+            <button>Order Now</button>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>© 2026 Foodie's Restaurant | All Rights Reserved</p>
+        <p>Contact: foodie.restaurant@gmail.com</p>
+    </footer>
+
+</body>
+</html>
