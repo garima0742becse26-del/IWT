@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>College Event</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: lightblue;
+            margin: 0;
+            text-align: center;
+        }
+
+        header {
+            background-color: navy;
+            color: white;
+            padding: 20px;
+        }
+
+        .box {
+            background-color: white;
+            margin: 20px auto;
+            padding: 20px;
+            width: 80%;
+            border-radius: 10px;
+        }
+
+        img {
+            width: 100%;
+            max-width: 400px;
+            height: auto;
+        }
+
+        button {
+            background-color: blue;
+            color: white;
+            padding: 10px;
+            border: none;
+        }
+
+        @media (max-width: 600px) {
+            .box {
+                width: 90%;
+                padding: 10px;
+            }
+
+            h1 {
+                font-size: 24px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>College Annual Event</h1>
+    </header>
+
+    <div class="box">
+        <h2>Welcome to College Fest</h2>
+
+        <img src="https://placehold.co/400x200"
+             alt="College Event Image">
+
+        <p>Join us for fun, music and cultural activities.</p>
+
+        <p>Date: 15 December 2026</p>
+
+        <button onclick="alert('Thank you for joining!')">
+            Register Now
+        </button>
+    </div>
+
+</body>
+</html>
