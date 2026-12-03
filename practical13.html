@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Shopping Product Card</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            margin: 0;
+            padding: 30px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+
+        .card {
+            width: 320px;
+            background-color: white;
+            margin: 40px auto;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: contain;
+            background-color: #fafafa;
+            border-radius: 8px;
+        }
+
+        .card h2 {
+            color: #222;
+            font-size: 22px;
+        }
+
+        .rating {
+            color: #f39c12;
+            font-size: 15px;
+        }
+
+        .description {
+            color: #666;
+            font-size: 14px;
+            line-height: 1.5;
+        }
+
+        .price {
+            color: #222;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .old-price {
+            color: gray;
+            text-decoration: line-through;
+            font-size: 16px;
+        }
+
+        .discount {
+            color: green;
+            font-size: 15px;
+        }
+
+        button {
+            width: 100%;
+            background-color: #ff9900;
+            color: black;
+            padding: 12px;
+            border: none;
+            border-radius: 25px;
+            font-size: 16px;
+            margin-top: 10px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #e68a00;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Online Shopping Store</h1>
+
+    <div class="card">
+
+        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600"
+             alt="Stylish wrist watch">
+
+        <h2>Classic Smart Watch</h2>
+
+        <p class="rating">★★★★★ (4.5/5)</p>
+
+        <p class="description">
+            Stylish smart watch with fitness tracking,
+            Bluetooth connectivity and long battery life.
+        </p>
+
+        <p class="price">
+            ₹1,999
+            <span class="old-price">₹2,999</span>
+        </p>
+
+        <p class="discount">33% OFF</p>
+
+        <button>Add to Cart</button>
+
+    </div>
+
+</body>
+</html>
