@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Pseudo Classes</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: lightblue;
+            text-align: center;
+        }
+
+        h1 {
+            color: darkblue;
+        }
+
+        .box {
+            background-color: white;
+            width: 300px;
+            margin: 40px auto;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        /* Pseudo-class */
+        button:hover {
+            background-color: darkblue;
+            color: white;
+        }
+
+        a:hover {
+            color: red;
+        }
+
+        /* Pseudo-element */
+        h2::before {
+            content: "★ ";
+            color: orange;
+        }
+
+        h2::after {
+            content: " ★";
+            color: orange;
+        }
+
+        p::first-letter {
+            color: red;
+            font-size: 25px;
+        }
+
+        button {
+            background-color: lightgreen;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS Pseudo Classes and Elements</h1>
+
+    <div class="box">
+
+        <h2>Welcome to My Webpage</h2>
+
+        <p>This webpage demonstrates CSS pseudo-classes and pseudo-elements.</p>
+
+        <a href="https://www.google.com">Visit Google</a>
+
+        <br><br>
+
+        <button>Click Me</button>
+
+    </div>
+
+</body>
+</html>
